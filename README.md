@@ -13,7 +13,7 @@ A Oficina Mecânica da Ellis Maria controla o fluxo de veículos, ordens de serv
 
 ## Documento do projeto
 
-A numeração é a do modelo de trabalho do IFPR, a mesma dos trabalhos de Projeto e Desenvolvimento de Sistemas. Quando uma seção ficar pronta, troque o ⬜ por ✅.
+A numeração é a do modelo do trabalho do IFPR, a mesma dos trabalhos de Projeto e Desenvolvimento de Sistemas. Quando uma seção ficar pronta, troque o ⬜ por ✅.
 
 | Seção | Arquivo | Situação |
 |---|---|---|
