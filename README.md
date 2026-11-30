@@ -1,20 +1,15 @@
-# DMTcontrol: gestão de manutenção de DMTs e cilindros de gás 
+# AutoFix: gestão de ordens de serviço e manutenção mecânica
 
-> **Antes de tudo.** Este é o modelo do Projeto Integrador de Análise e Projeto de Sistemas. Se você está lendo isto no seu próprio repositório, deu certo. Troque o título acima pelo nome do seu sistema e por uma frase que diga o que ele faz, preencha a autoria e o cliente e apague este aviso.
-
-Projeto Integrador de Análise e Projeto de Sistemas, 2026.
+Projeto Integrador de Análise e Projeto de Sistemas, 2026.  
 IFPR, Centro de Referência Ponta Grossa. Técnico em Informática Integrado ao Ensino Médio.
 
-**Autoria:** _Nathaly Vitória de Ananias Fernandes_
+**Autoria:** Nathaly Vitória
 
-**Cliente:** _Chefe Armeiro, responsável pela Oficina de Armamento da Divisão de Reconhecimento."._
+**Cliente:** Ellis Maria (Proprietária da Oficina Mecânica).
 
 ## Apresentação do projeto
 
-<!-- Três a cinco frases para quem nunca ouviu falar do seu sistema. Qual é o problema, para quem, e o que o sistema faz a respeito.
-     Escreva depois de terminar a 4.1. É um resumo dela, com as suas palavras. -->
-
-_A Oficina de Armamento controla o estado dos Dispositivos de Manobra Tridimensional (DMT) e a recarga de gás em fichas de papel. Esse processo manual faz com que equipamentos defeituosos voltem ao uso e que faltem suprimentos em momentos críticos. O DMTControl centraliza o histórico de manutenções, o cadastro de peças e o controle de estoque de gás para a Divisão de Reconhecimento. O sistema garante a rastreabilidade das condições de cada DMT antes do envio dos soldados para o campo._
+A Oficina Mecânica da Ellis Maria controla o fluxo de veículos, ordens de serviço e estoque de peças através de blocos de papel e anotações manuais. Esse processo causa extravio de fichas, atraso na execução de reparos e falta de peças essenciais no momento do serviço. O AutoFix digitaliza esse fluxo, centralizando o histórico de atendimentos, o controle de peças utilizadas, os orçamentos e a situação de cada veículo em manutenção. O sistema garante transparência para os proprietários e agilidade na oficina.
 
 ## Documento do projeto
 
@@ -22,16 +17,16 @@ A numeração é a do modelo de trabalho do IFPR, a mesma dos trabalhos de Proje
 
 | Seção | Arquivo | Situação |
 |---|---|---|
-| 3.1 Abordagem de Desenvolvimento | [docs/3.1-abordagem-de-desenvolvimento.md](docs/3.1-abordagem-de-desenvolvimento.md) | ⬜ |
+| 3.1 Abordagem de Desenvolvimento | [docs/3.1-abordagem-de-desenvolvimento.md](docs/3.1-abordagem-de-desenvolvimento.md) | ✅ |
 | 3.2 Ferramentas e Tecnologias | [docs/3.2-ferramentas-e-tecnologias.md](docs/3.2-ferramentas-e-tecnologias.md) | ⬜ |
 | 3.3 Arquitetura do Sistema | [docs/3.3-arquitetura-do-sistema.md](docs/3.3-arquitetura-do-sistema.md) | ⬜ |
-| 4.1 Descrição do Projeto | [docs/4.1-descricao-do-projeto.md](docs/4.1-descricao-do-projeto.md) | ⬜ |
+| 4.1 Descrição do Projeto | [docs/4.1-descricao-do-projeto.md](docs/4.1-descricao-do-projeto.md) | ✅ |
 | 4.2 Análise do Sistema | [docs/4.2-analise-do-sistema.md](docs/4.2-analise-do-sistema.md) | ⬜ |
-| 4.2.1 Levantamento de Requisitos | [docs/4.2.1-levantamento-de-requisitos.md](docs/4.2.1-levantamento-de-requisitos.md) | ⬜ |
-| 4.2.2 Modelagem de Casos de Uso | [docs/4.2.2-casos-de-uso.md](docs/4.2.2-casos-de-uso.md) | ⬜ |
-| 4.2.3 Modelagem de Classes | [docs/4.2.3-classes.md](docs/4.2.3-classes.md) | ⬜ |
+| 4.2.1 Levantamento de Requisitos | [docs/4.2.1-levantamento-de-requisitos.md](docs/4.2.1-levantamento-de-requisitos.md) | ✅ |
+| 4.2.2 Modelagem de Casos de Uso | [docs/4.2.2-casos-de-uso.md](docs/4.2.2-casos-de-uso.md) | ✅ |
+| 4.2.3 Modelagem de Classes | [docs/4.2.3-classes.md](docs/4.2.3-classes.md) | ✅ |
 | 4.2.4 Modelagem de Sequência | [docs/4.2.4-sequencia.md](docs/4.2.4-sequencia.md) | ⬜ |
-| 4.2.5 Modelagem de Atividade | [docs/4.2.5-atividade.md](docs/4.2.5-atividade.md) | ⬜ |
+| 4.2.5 Modelagem de Atividade | [docs/4.2.5-atividade.md](docs/4.2.5-atividade.md) | ✅ |
 | 4.2.6 Modelagem de Banco de Dados | [docs/4.2.6-banco-de-dados.md](docs/4.2.6-banco-de-dados.md) | ⬜ |
 | 4.2.7 Design de Interface | [docs/4.2.7-design-de-interface.md](docs/4.2.7-design-de-interface.md) | ⬜ |
 
