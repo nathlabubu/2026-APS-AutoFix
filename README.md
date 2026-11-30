@@ -27,7 +27,7 @@ A numeração é a do modelo de trabalho do IFPR, a mesma dos trabalhos de Proje
 | 4.2.3 Modelagem de Classes | [docs/4.2.3-classes.md](docs/4.2.3-classes.md) | ✅ |
 | 4.2.4 Modelagem de Sequência | [docs/4.2.4-sequencia.md](docs/4.2.4-sequencia.md) | ✅ |
 | 4.2.5 Modelagem de Atividade | [docs/4.2.5-atividade.md](docs/4.2.5-atividade.md) | ✅ |
-| 4.2.6 Modelagem de Banco de Dados | [docs/4.2.6-banco-de-dados.md](docs/4.2.6-banco-de-dados.md) | ⬜ |
+| 4.2.6 Modelagem de Banco de Dados | [docs/4.2.6-banco-de-dados.md](docs/4.2.6-banco-de-dados.md) | ✅ |
 | 4.2.7 Design de Interface | [docs/4.2.7-design-de-interface.md](docs/4.2.7-design-de-interface.md) | ⬜ |
 
 ## Tecnologias
@@ -51,3 +51,5 @@ Os diagramas vão para `diagramas/`, sempre em dois arquivos com o mesmo nome. O
 A pasta [`exemplo-bibliotech/`](exemplo-bibliotech/) tem as seções do BiblioTech já resolvidas, com os mesmos nomes de arquivo do seu `docs/`. Quando travar, abra a seção do BiblioTech ao lado da sua e pergunte o que eu fiz ali naquele ponto. Copiar a frase trocando o nome do sistema não conta como seção feita.
 
 O exemplo cresce a cada aula no [repositório do modelo](https://github.com/Profe-Berssa-IFPR/2026-APS-modelo/tree/main/exemplo-bibliotech). A cópia que veio para o seu repositório para na seção que existia no dia em que você o criou. Para ver as seções novas, é lá que você olha.
+
+> **Nota de transparência:** Ferramenta de inteligência artificial foi utilizada como apoio na revisão textual e na estruturação da sintaxe XML dos diagramas a partir da análise autoral do projeto.
